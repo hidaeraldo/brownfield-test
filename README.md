@@ -56,35 +56,3 @@ Brownfield development refers to integrating React Native into existing native a
 1. **Native Android Development**: Work in the `native-android/` directory for native Android features
 2. **React Native Development**: Work in the `react-native-brownfield/` directory for React Native components
 3. **Integration**: The projects are configured to work together through the brownfield setup
-
-## Building
-
-### Android
-```bash
-cd native-android
-./gradlew assembleDebug
-```
-
-### React Native Bundle
-```bash
-cd react-native-brownfield
-npx react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
-```
-
-## Troubleshooting
-
-- Ensure both projects are properly configured
-- Check that all dependencies are installed
-- Verify Android SDK and build tools are properly set up
-- Check Metro bundler is running for React Native development
-
-## Contributing
-
-1. Make changes in the appropriate project directory
-2. Test both native and React Native functionality
-3. Ensure integration works correctly
-4. Commit changes to the wrapper repository
-
-## License
-
-[Your License Here] 
