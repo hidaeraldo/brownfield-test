@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">asaconnectqa.asacore.com</domain>
+        <domain includeSubdomains="true">asaconnectdev.asacore.com</domain>
+        <domain includeSubdomains="true">asaconnectuat.asacore.com</domain>
+        <domain includeSubdomains="true">asaconnect.asacore.com</domain>
+        <domain includeSubdomains="true">asacore.com</domain>
+    </domain-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+</network-security-config>

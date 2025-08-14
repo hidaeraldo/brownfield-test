@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611021833993",
+    "project_id": "nativebrownfield",
+    "storage_bucket": "nativebrownfield.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611021833993:android:23c6cbe0a5df5be0acb5d8",
+        "android_client_info": {
+          "package_name": "com.nativebrownfield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArqzjSyLwiMGpcrCOU1A2znagqmnQ05Qo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
